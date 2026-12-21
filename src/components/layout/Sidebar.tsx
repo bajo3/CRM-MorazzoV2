@@ -112,6 +112,12 @@ const NavContent = ({
 
     <div className="border-t border-white/8 px-4 py-3">
       <p className="text-[10px] text-slate-600">GlassFlow CRM · MVP</p>
+      <p className="mt-1 text-[11px] text-slate-500">
+        Desarrollado por{" "}
+        <a href="https://www.nodvanta.com" target="_blank" rel="noopener noreferrer" className="hover:text-slate-300 hover:underline">
+          Nodvanta
+        </a>
+      </p>
     </div>
   </>
 );
